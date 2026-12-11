@@ -12,7 +12,7 @@ export const business = {
   postalCode: '68100',
   department: 'Haut-Rhin',
   region: 'Alsace',
-  github: 'https://github.com/Alexsansdraps',
+  github: 'https://github.com/alextects',
   /** page de réservation Google Agenda (premier rendez-vous, en visio ou en vrai) */
   booking: 'https://calendar.app.google/j8M5FrwVp79yotrp7',
   since: 2019,
